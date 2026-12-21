@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2f6b3a">
+  <title>La Graine – Gestion</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre">
+    <a href="#/accueil" class="marque" aria-label="Accueil">
+      <img src="icon.svg" alt="" width="28" height="28">
+      <span>La Graine</span>
+    </a>
+    <button id="etat-sync" class="etat-sync" type="button" title="Synchronisation">●</button>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menu principal">
+    <a href="#/accueil" data-page="accueil"><span class="ico">⌂</span>Accueil</a>
+    <a href="#/visites" data-page="visites"><span class="ico">✎</span>Visites</a>
+    <a href="#/ecoles" data-page="ecoles"><span class="ico">▦</span>Écoles</a>
+    <a href="#/enseignants" data-page="enseignants"><span class="ico">☺</span>Enseignants</a>
+    <a href="#/activites" data-page="activites"><span class="ico">◷</span>Activités</a>
+    <a href="#/caisse" data-page="caisse" class="bureau-seul"><span class="ico">$</span>Caisse</a>
+    <a href="#/stock" data-page="stock" class="bureau-seul"><span class="ico">▣</span>Stock</a>
+    <a href="#/rapports" data-page="rapports" class="bureau-seul"><span class="ico">▤</span>Rapports</a>
+    <a href="#/parametres" data-page="parametres"><span class="ico">⚙</span>Réglages</a>
+  </nav>
+
+  <main id="page" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="seed.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

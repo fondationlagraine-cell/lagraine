@@ -1,0 +1,14 @@
+{
+  "name": "La Graine – Gestion",
+  "short_name": "La Graine",
+  "description": "Gestion des écoles, enseignants, visites et caisse de la Fondation La Graine",
+  "lang": "fr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f3",
+  "theme_color": "#2f6b3a",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
